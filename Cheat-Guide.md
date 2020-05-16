@@ -66,3 +66,7 @@ add_filter('star_rating_field_admin_star_classes', function($classes) {
   return array('empty-star', 'half-star', 'full-star');
 });
 ```
+
+# Use your own stars (on your site)
+
+Get ACF to return `Number` and write your own logic, or `List (unstyled)` and write your own CSS.
